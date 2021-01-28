@@ -3,7 +3,7 @@
 The goal of this project is to create a highly functional to-do list
 # Team Roles [WIP]
 
-Team Leader (Parts 1 - 4)
+* Team Leader (Parts 1 - 4)
 * Person in charge of the Git (Parts 2 - 4) - Roberto
 * Person in charge of design (Part 2) -  Traae
 * Person in charge of development (Parts 3 - 4) - Traae
