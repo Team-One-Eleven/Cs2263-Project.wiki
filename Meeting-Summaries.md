@@ -1,7 +1,9 @@
+# Assignment Part 0
 ## Meeting 01 01/31/2021
 * Brief introductions and discussing what we expect of the project.
 * Commiseration of homework load.
 
+# Assignment Part 1
 ## Meeting 02 02/02/2021
 * Roberto was unable to join the the voice chat, but was in the text chat.
 * We briefly looked over part 1 of the project, and found that we were unprepared to discuss it at the time.
