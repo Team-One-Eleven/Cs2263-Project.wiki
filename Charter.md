@@ -1,8 +1,14 @@
 # Project Summary
 
-The goal of this project is to create a highly functional to-do list/
+## Team Objective
 
-# Team Roles [WIP]
+Our team's goal for this project is to create a highly functional to-do list.
+To do so, we will complete all the necessary requirements to plan, design, implement, test, and deploy our software.
+
+## Team Roles and Assignment Procedures [WIP]
+
+Our team has delegated roles based on who volunteers for said roles. We are also in constant communication through
+Discord to ensure all role responsibilities are met.
 
 * Team Leader (Parts 1 - 4)
 * Person in charge of the Git (Parts 2 - 4) - Roberto
@@ -11,10 +17,10 @@ The goal of this project is to create a highly functional to-do list/
 * Person in charge of testing (Parts 2 - 4) - Roberto
 * Person in charge of deployment (Part 4) Braydon
 * Person in charge of UI (Parts 1 - 4) - Braydon
-* Person in charge of requirements (Parts 1 and 2)
+* Person in charge of requirements (Parts 1 and 2) Braydon
 * Person in charge of build (Parts 2 - 4)
 
-# Communication Methods
+## Communication Methods
 
 The Team is using a discord sever as our meeting room. 
 
