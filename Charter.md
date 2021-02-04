@@ -5,7 +5,7 @@
 Our team's goal for this project is to create a highly functional to-do list.
 To do so, we will complete all the necessary requirements to plan, design, implement, test, and deploy our software.
 
-## Team Roles and Role Assignment Procedures [WIP]
+## Team Roles and Role Assignment Procedures
 
 Our team has delegated roles based on who volunteers for said roles. We are also in constant communication through
 Discord to ensure all role responsibilities are met.
@@ -18,7 +18,7 @@ Discord to ensure all role responsibilities are met.
 * Person in charge of deployment (Part 4) Braydon
 * Person in charge of UI (Parts 1 - 4) - Braydon
 * Person in charge of requirements (Parts 1 and 2) Braydon
-* Person in charge of build (Parts 2 - 4)
+* Person in charge of build (Parts 2 - 4) Roberto
 
 ## Communication Methods
 
