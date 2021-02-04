@@ -5,7 +5,7 @@
 Our team's goal for this project is to create a highly functional to-do list.
 To do so, we will complete all the necessary requirements to plan, design, implement, test, and deploy our software.
 
-## Team Roles and Assignment Procedures [WIP]
+## Team Roles and Role Assignment Procedures [WIP]
 
 Our team has delegated roles based on who volunteers for said roles. We are also in constant communication through
 Discord to ensure all role responsibilities are met.
@@ -22,7 +22,10 @@ Discord to ensure all role responsibilities are met.
 
 ## Communication Methods
 
-The Team is using a discord sever as our meeting room. 
+The Team is using a discord sever as our meeting room. It gives us the ability to solve disputes rapidly 
+and maintain constant communication. 
+
+Disputes will be resolved ideally quickly as they arise with our communication method. 
 
 Discord twice a week in voice chat, heavily subsidized with text chat for real-time updates.
 Meetings are currently scheduled for Tuesday and Thursday at 10am. Last person in the chat is a rotten egg.
