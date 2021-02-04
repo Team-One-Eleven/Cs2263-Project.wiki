@@ -10,7 +10,7 @@ To do so, we will complete all the necessary requirements to plan, design, imple
 Our team has delegated roles based on who volunteers for said roles. We are also in constant communication through
 Discord to ensure all role responsibilities are met.
 
-* Team Leader (Parts 1 - 4)
+* Team Leader (Parts 1 - 4) Traae
 * Person in charge of the Git (Parts 2 - 4) - Roberto
 * Person in charge of design (Part 2) -  Traae
 * Person in charge of development (Parts 3 - 4) - Traae
