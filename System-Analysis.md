@@ -33,7 +33,7 @@
 |   | The user inputs this information.              |                                                                                                                                                                            |
 |   |                                                | The program displays an error if the email is not associated with an account or the password is invalid. If not, the user is then logged in and brought to the  main page. |
 
-|   |     Creating a New Task NWTSK    |                                                                                                                                  |
+|   |     Creating a New Task *NWTSK*    |                                                                                                                                  |
 |---|:--------------------------------:|----------------------------------------------------------------------------------------------------------------------------------|
 |   | **Active User**                  | **Program**                                                                                                                      |
 |   | The user clicks "New Task"       |                                                                                                                                  |
