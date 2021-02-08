@@ -41,7 +41,7 @@
 |   | The user inputs this information |                                                                                                                                  |
 |   |                                  | The task is added and the prompt is closed.                                                                                      |
 
-|   |                                Editing a Task EDTSK                               |                                                                                                                                                                                                                        |
+|   |                                Editing a Task *EDTSK*                               |                                                                                                                                                                                                                        |
 |---|:---------------------------------------------------------------------------------:|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |   | **User**                                                                          | **Program**                                                                                                                                                                                                            |
 |   | The user selects a task from the currently active list                            |                                                                                                                                                                                                                        |
@@ -51,7 +51,7 @@
 |   | The user, upon completing the necessary edits, selects either "Save" or "Discard" |                                                                                                                                                                                                                        |
 |   |                                                                                   | If "Save" is selected, the changed are saved and the user returns to the original prompt of the task. <br>If "Discard" is selected, the changes are discarded and the user returns to the original prompt of the task. |
 
-|   |                 Completing a Task CPTSK                |                                                                                                           |
+|   |                 Completing a Task *CPTSK*                |                                                                                                           |
 |---|:------------------------------------------------------:|-----------------------------------------------------------------------------------------------------------|
 |   | **User**                                               | **Program**                                                                                               |
 |   | The user selects a task from the currently active list |                                                                                                           |
@@ -59,7 +59,7 @@
 |   | The user selects "Complete Task"                       |                                                                                                           |
 |   |                                                        | The task is added to the list of completed tasks, and removed from all other lists. The prompt is closed. |
 
-|   |                  Removing a Task RMTSK                 |                                                                                                                                                       |
+|   |                  Removing a Task *RMTSK*                 |                                                                                                                                                       |
 |---|:------------------------------------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------|
 |   | **User**                                               | **Program**                                                                                                                                           |
 |   | The user selects a task from the currently active list |                                                                                                                                                       |
@@ -69,7 +69,7 @@
 |   | The user selects "I'm Sure" or "Return"                |                                                                                                                                                       |
 |   |                                                        | If "I'm Sure" is selected, the task is removed, and the task dialog box is closed. <br>If "Discard" is selected, the user returns to the task prompt. |
 
-|   |         Creating a New Section NWSCT        |                                                                                                                                                                                                                                     |
+|   |         Creating a New Section *NWSCT*        |                                                                                                                                                                                                                                     |
 |---|:-------------------------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |   | **Active User**                             | **Program**                                                                                                                                                                                                                         |
 |   | The user clicks "New Section"               |                                                                                                                                                                                                                                     |
