@@ -10,3 +10,13 @@
 * We came the conclusion that we wanted to see this weeks lectures in class, and better understand the project before applying our effort fruitlessly.
 * Meeting Conclusion: Everyone get caught up and review the project, such that we're ready to discuss in earnest on Thursday.
 * Post Meeting: Braydon sheds a single tear of pain being forced to listen to Traae's autistic screeching about how Spiderman is an attention-seeking leech, and not-cool guy.
+
+## Meeting 03 02/04/2021
+* Everyone made it, despite exhausting holding down a majority of the team.
+* Clarified team roles.
+* We review the project description with a focus on the user interactions.
+* Discussed the difference and purpose of the use case diagram and the individual cases tables
+* Traae is set to draft the diagram
+* Braydon is set to draft the cases
+* Everything will be up to be editing as a team, with a standard of daily commits.
+* Meeting Conclusion: Get stuff drafted and we'll be in touch.
