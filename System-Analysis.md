@@ -111,7 +111,7 @@
 |   | The user inputs the necessary data  |                                                                                                        |
 |   |                                     | The program ensures there is a title and description as per Rule 4. If so, the list changes are saved. |
 
-|   |          Editing a List EDLST         |                                                                                                                                                                                                                                            |
+|   |          Removing a List RMLST         |                                                                                                                                                                                                                                            |
 |---|:-------------------------------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |   | **Active User**                       | **Program**                                                                                                                                                                                                                                |
 |   | The user clicks "Remove Current List" |                                                                                                                                                                                                                                            |
