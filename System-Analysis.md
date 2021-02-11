@@ -77,7 +77,7 @@
 |   | The user optionally inputs this information |                                                                                                                                                                                                                                     |
 |   |                                             | The section is added to the currently active list and the prompt is closed.                                                                                                                                                         |
 
-|   |                         Edit a Section EDSCT                         |                                                                                 |
+|   |                         Edit a Section *EDSCT*                         |                                                                                 |
 |---|:--------------------------------------------------------------------:|---------------------------------------------------------------------------------|
 |   | **Active User**                                                      | **Program**                                                                     |
 |   | The user selects a section from the list.                             |                                                                                 |
@@ -85,9 +85,9 @@
 |   | The user selects the "Edit" button.                                   |                                                                                 |
 |   |                                                                      | The prompt refreshes, displaying the details as editable text boxes.            |
 |   | The user makes the necessary changes and selects "Save" or "Discard". |                                                                                 |
-|   |                                                                      |                                                                                 |
+|   |                                                                      | The program returns to the uneditable details of the section.                   |
 
-|   |          Remove a Section RMSCT          |                                                                                                                                                       |
+|   |          Remove a Section *RMSCT*          |                                                                                                                                                       |
 |---|:----------------------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------|
 |   | **Active User**                          | **Program**                                                                                                                                           |
 |   | The user selects a section from the list. |                                                                                                                                                       |
@@ -95,7 +95,7 @@
 |   | The user selects the "Remove" button.     |                                                                                                                                                       |
 |   |                                          | A confirmation prompt is displayed. If confirmed, the section is removed. All tasks within the section<br>become part of the list the section was in. |
 
-|   |      Creating a New List NWLST     |                                                                                                                              |
+|   |      Creating a New List *NWLST*     |                                                                                                                              |
 |---|:----------------------------------:|------------------------------------------------------------------------------------------------------------------------------|
 |   | **Active User**                    | **Program**                                                                                                                  |
 |   | The user clicks "New List".         |                                                                                                                              |
@@ -103,7 +103,7 @@
 |   | The user inputs the necessary data. |                                                                                                                              |
 |   |                                    | The program ensures there is a title and description as per Rule 4. If so, the list is created in the currently active list. |
 
-|   |         Editing a List EDLST        |                                                                                                        |
+|   |         Editing a List *EDLST*        |                                                                                                        |
 |---|:-----------------------------------:|--------------------------------------------------------------------------------------------------------|
 |   | **Active User**                     | **Program**                                                                                            |
 |   | The user clicks "Edit Current List". |                                                                                                        |
@@ -111,13 +111,13 @@
 |   | The user inputs the necessary data.  |                                                                                                        |
 |   |                                     | The program ensures there is a title and description as per Rule 4. If so, the list changes are saved. |
 
-|   |          Removing a List RMLST         |                                                                                                                                                                                                                                            |
+|   |          Removing a List *RMLST*         |                                                                                                                                                                                                                                            |
 |---|:-------------------------------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |   | **Active User**                       | **Program**                                                                                                                                                                                                                                |
 |   | The user clicks "Remove Current List". |                                                                                                                                                                                                                                            |
 |   |                                       | The program displays a prompt, making the user aware that deleting the list will remove all the contents of the list.<br>If the prompt is confirmed, the list is removed and the active list is changed to the parent of the deleted list. |
 
-|   |                    Change System Settings CGSET                    |                                                                                                                                                                                                                                                                              |
+|   |                    Change System Settings *CGSET*                    |                                                                                                                                                                                                                                                                              |
 |---|:------------------------------------------------------------------:|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |   | **Active User**                                                    | **Program**                                                                                                                                                                                                                                                                  |
 |   | The user clicks the settings icon.                                  |                                                                                                                                                                                                                                                                              |
@@ -125,7 +125,7 @@
 |   | The user changes the settings as necessary, then closes the dialog. |                                                                                                                                                                                                                                                                              |
 |   |                                                                    | The program saves the state of the settings upon being closed, and refreshes the UI to reflect the changes if necessary.                                                                                                                                                     |
 
-|   |      Program Exit PREXIT      |                                                                                                                               |
+|   |      Program Exit *PREXIT*      |                                                                                                                               |
 |---|:-----------------------------:|-------------------------------------------------------------------------------------------------------------------------------|
 |   | **Active User**               | **Program**                                                                                                                   |
 |   | The user clicks the exit icon. |                                                                                                                               |
