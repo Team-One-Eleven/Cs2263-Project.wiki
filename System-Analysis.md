@@ -1,7 +1,7 @@
 # USE CASES
 
 ## Use Case Diagram
-![test image](images/test.png "Test Image")
+![Use Case Diagram]("images/Use Case Diagram.png" "Use Case Diagram")
 
 ## Use Case Charts
 
