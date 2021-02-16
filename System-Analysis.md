@@ -1,7 +1,7 @@
 # USE CASES
 
 ## Use Case Diagram
-![Use Case Diagram](./images/Use Case Diagram.png)
+![Use Case Diagram](./images/UseCaseDiagram.png)
 
 ## Use Case Charts
 
