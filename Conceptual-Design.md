@@ -1,1 +1,2 @@
-https://lucid.app/lucidchart/invitations/accept/f0b3be31-6b34-4e6a-b750-481ef00822dd
+# Conceptual Classes - Working Draft
+![Use Case Diagram](./images/ConceptualDesignDiagram.png)
