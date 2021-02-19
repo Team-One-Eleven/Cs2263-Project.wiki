@@ -20,3 +20,27 @@
 * Braydon is set to draft the cases
 * Everything will be up to be editing as a team, with a standard of daily commits.
 * Meeting Conclusion: Get stuff drafted and we'll be in touch.
+
+## Meeting 04 02/09/2021
+* We got a little bit of work done from our previous assignment.
+* Discussed the next step of part 1
+* Meeting Conclusion: Everyone agreed, "Welp, nothing to do but do it."
+
+
+## Meeting 05 02/11/2021
+* Robert was unable to join us.
+* Everything but the Conceptual classes have taken shape.
+* We talk about how the system will work. Traae turn's on his web cam with view of pen and paper and sketches it out.
+* We also sketch a little of the UI.
+* Meeting Conclusion: Continue working.
+
+## Meeting 06 02/16/2021
+* Meeting lasted about 3 minutes; no one had anything to new.
+* Meeting Conclusion: Continue Working.
+
+## Meeting 07 02/18/2021
+* We talked about and looked over the conceptual classes diagram.
+* Traae had to redo his speculative system after rereading the project description and finding something that was hidden.
+* Braydon says he'll flesh out the test cases.
+* Everyone's still a little unsure of the level of draft our current work needs to be in, and how much will be revised as we go.
+* Meeting Conclusion: Finish up what we've got, and turn it in.
