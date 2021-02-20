@@ -117,7 +117,7 @@
 |   | The user clicks "Remove Current List". |                                                                                                                                                                                                                                            |
 |   |                                       | The program displays a prompt, making the user aware that deleting the list will remove all the contents of the list.<br>If the prompt is confirmed, the list is removed and the active list is changed to the parent of the deleted list. |
 
-|   |                Search Items SRCIT                |                                                                                 |
+|   |                Search Items *SRCIT*                |                                                                                 |
 |---|:------------------------------------------------:|---------------------------------------------------------------------------------|
 |   | **Active User**                                  | **Program**                                                                     |
 |   | The user types something in the search box       |                                                                                 |
