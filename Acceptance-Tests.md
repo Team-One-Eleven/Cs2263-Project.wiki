@@ -59,3 +59,101 @@
 **GIVEN:** There is a task that is not currently completed
 <br>**WHEN:** The user selects "Complete Task"
 <br>**THEN:** The task is removed from all lists and added to the completed list
+
+# Removing a Task *RMTSK*
+
+**GIVEN:** There is a task to be removed, that is owned by the currently active user
+<br>**WHEN:** The user selects the task, selects "Remove", and selects "I'm Sure".
+<br>**THEN:** The task is removed from all lists
+
+**GIVEN:** There is a task to be removed, that is owned by the currently active user
+<br>**WHEN:** The user selects the task, selects "Remove", and selects "Return".
+<br>**THEN:** The task remains unchanged and the user is returned to the task menu
+
+# Creating a New Section *NWSCT*
+
+**GIVEN:** There is a list selected
+<br>**WHEN:** The user selects "New Section", and inputs the optional information correctly
+<br>**THEN:** A new section is created with the given information
+
+**GIVEN:** There is a list selected
+<br>**WHEN:** The user selects "New Section", and does NOT input the optional information correctly
+<br>**THEN:** An error is displayed (Title too long/invalid, description too long/invalid), and the user is allowed to continue changing the details or cancel
+
+**GIVEN:** There is a list selected
+<br>**WHEN:** The user selects "New Section", and inputs no additional information
+<br>**THEN:** A new section is created, titled "Section n" with n being the number of current sections + 1.
+
+# Edit a Section *EDSCT*
+
+**GIVEN:** There is a section selected
+<br>**WHEN:** The user modifies the section with valid information and selects "Save"
+<br>**THEN:** The section is updated with the given information
+
+**GIVEN:** There is a section selected
+<br>**WHEN:** The user does NOT modify the section with valid information and selects "Save"
+<br>**THEN:** An error is displayed (Title too long/invalid, description too long/invalid), and the user is allowed to continue changing the details or cancel
+
+# Remove a Section *RMSCT*
+
+**GIVEN:** There is a section selected
+<br>**WHEN:** The user selects "Remove"
+<br>**THEN:** The section is removed and all items in the section become part of that section's list
+
+# Creating a New List *NWLST*
+
+**GIVEN:** The user is within a list
+<br>**WHEN:** The user selects "New List", and inputs a title and description which is correctly formatted
+<br>**THEN:** The new list is added to the current list and the user is placed inside it
+
+**GIVEN:** The user is within a list
+<br>**WHEN:** The user selects "New List", and inputs a title and description which is NOT correctly formatted
+<br>**THEN:** An error is displayed (Title too long/invalid, description too long/invalid), and the user is allowed to continue changing the details or cancel
+
+# Editing a List *EDLST*
+
+**GIVEN:** The user is within a list
+<br>**WHEN:** The user selects "Edit Current List", and inputs a title and description which is correctly formatted
+<br>**THEN:** The list is updated with the new information
+
+**GIVEN:** The user is within a list
+<br>**WHEN:** The user selects "Edit Current List", and inputs a title and description which is NOT correctly formatted
+<br>**THEN:** An error is displayed (Title too long/invalid, description too long/invalid), and the user is allowed to continue changing the details or cancel
+
+# Removing a List *RMLST*
+
+**GIVEN:** The user is within a list
+<br>**WHEN:** The user selects "Remove List"
+<br>**THEN:** The list is removed and all items in the list move up to the parent list
+
+# Search Items *SRCIT*
+
+**GIVEN:** The user is logged in
+<br>**WHEN:** The user types something in the search box
+<br>**THEN:** The list view updates with relevant items that can be selected
+
+**GIVEN:** The user is logged in
+<br>**WHEN:** The user types something in the search box which contains invalid characters (non A-Z0-9, etc)
+<br>**THEN:** The search fails and no items are displayed
+
+# Change System Settings *CGSET*
+
+**GIVEN:** The user is logged in
+<br>**WHEN:** The user enters the settings menu, modifies a setting, and clicks save
+<br>**THEN:** The settings are saved
+
+**GIVEN:** The user is in the settings menu
+<br>**WHEN:** The user modifes the data directory
+<br>**THEN:** The modified directory is saved
+
+**GIVEN:** The user is in the settings menu
+<br>**WHEN:** The user modifes the data directory but the path is invalid
+<br>**THEN:** An error message is displayed indicating an invalid directory has been input
+
+
+
+# Program Exit *PREXIT*
+
+**GIVEN:** The program is running
+<br>**WHEN:** The user clicks the exit icon
+<br>**THEN:** The program confirms the exit to the user and exits, if its not confirmed, the program remains running
