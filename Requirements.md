@@ -154,20 +154,20 @@ Each implementation of the system will require (at a minimum) the following desi
 * The following is a list of tools that will be needed in order to implement your system, and which will be utilized throughout this project.
 
 ### Required Tools
-A Good Java IDE
-Java - as the language for implementation (JDK 13+)
-GitHub - for project management
-Git - Source Code Management
-GitFlow - repository management
-Gradle - Build and Dependency Management
-JavaFX - UI
-Gson - for JSON data serialization
-Checkstyle - to check your project's code style
-PMD - to check for coding issues
-SpotBugs - to check for coding issues
-Travis CI - to automate building in a fresh environment
-JUnit - for unit testing
-JPackage and JLink (part of JDK) - to construct installable components
-LucidCharts - for designing your system
-GitHub Wiki - for project design and documentation
-GitHub Pages - for the project page
+* A Good Java IDE
+* Java - as the language for implementation (JDK 13+)
+* GitHub - for project management
+* Git - Source Code Management
+* GitFlow - repository management
+* Gradle - Build and Dependency Management
+* JavaFX - UI
+* Gson - for JSON data serialization
+* Checkstyle - to check your project's code style
+* PMD - to check for coding issues
+* SpotBugs - to check for coding issues
+* Travis CI - to automate building in a fresh environment
+* JUnit - for unit testing
+* JPackage and JLink (part of JDK) - to construct installable components
+* LucidCharts - for designing your system
+* GitHub Wiki - for project design and documentation
+* GitHub Pages - for the project page
