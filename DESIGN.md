@@ -5,3 +5,6 @@
 
 ## UI Diagram
 ![UI Diagram](./images/UI.png)
+
+## Sequence Diagrams
+![Sequence Diagram](./images/seqdiag.png)
