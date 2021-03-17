@@ -44,3 +44,21 @@
 * Braydon says he'll flesh out the test cases.
 * Everyone's still a little unsure of the level of draft our current work needs to be in, and how much will be revised as we go.
 * Meeting Conclusion: Finish up what we've got, and turn it in.
+
+## Meeting 08 02/23/2021
+*
+
+## Meeting 09 02/25/2021
+*
+
+## Meeting 10 03/02/2021
+*
+
+## Meeting 11 03/04/2021
+*
+
+## Meeting 13 02/09/2021
+*
+
+## Meeting 14 02/11/2021
+*
