@@ -45,6 +45,8 @@
 * Everyone's still a little unsure of the level of draft our current work needs to be in, and how much will be revised as we go.
 * Meeting Conclusion: Finish up what we've got, and turn it in.
 
+# Assignment Part 2
+
 ## Meeting 08 02/23/2021
 * We looked over Part 2
 * Reminder to turn in the part one evaluation.
@@ -68,6 +70,8 @@
 * Braydon is planning doing the Sequence Diagrams
 * We have a long discussion making sure we understand the system and how it will be implemented, noting that only possible semantic changes might need to be made at implementation.
 * Polish it up and ready it to turn in.
+
+# Assignment Part 3
 
 ## Meeting 14 03/16/2021
 * Look over part three, relatively short as we just need to work at this point. 
