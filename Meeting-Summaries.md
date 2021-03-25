@@ -46,19 +46,38 @@
 * Meeting Conclusion: Finish up what we've got, and turn it in.
 
 ## Meeting 08 02/23/2021
-*
+* We looked over Part 2
+* Reminder to turn in the part one evaluation.
+* Traae will continue the design diagram.
+* Braydon is on ui.
+* Robert is on our sequence diagrams.
 
 ## Meeting 09 02/25/2021
-*
+* Short meeting, just keep working.
 
 ## Meeting 10 03/02/2021
-*
+* Talk over design decisions
+* Haven't really heard from Robert
+* Keep on working.
 
-## Meeting 11 03/04/2021
-*
+## Meeting 11 03/09/2021
+* Another short meeting
+* Just keep working
 
-## Meeting 13 02/09/2021
-*
+## Meeting 13 03/11/2021
+* Braydon is planning doing the Sequence Diagrams
+* We have a long discussion making sure we understand the system and how it will be implemented, noting that only possible semantic changes might need to be made at implementation.
+* Polish it up and ready it to turn in.
 
-## Meeting 14 02/11/2021
-*
+## Meeting 14 03/16/2021
+* Look over part three, relatively short as we just need to work at this point. 
+* Reminder to turn in Part 2 evaluation.
+
+## Meeting 15 03/18/21
+* Another Short meeting.
+* Just keep working.
+
+## Meeting 16 03/23/21
+* Braydon got the project files initialized on git.
+* Other than that no updates, we're both just working on it.
+* Hopefully something to show for it Thursday.
