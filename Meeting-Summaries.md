@@ -85,3 +85,14 @@
 * Braydon got the project files initialized on git.
 * Other than that no updates, we're both just working on it.
 * Hopefully something to show for it Thursday.
+
+## Meeting 17 03/25/201
+* Most of the boilerplate implementation is done.
+* Traae has noticed some design problems and is working on a fix.
+* Just keeping working.
+
+## Meeting 18 03/30/21
+* Last week of this part, dear god time is moving fast.
+* Traae almost has the design problems figured out, today is a big dev day.
+* Braydon's still hammering out the UI.
+* We're unsure we'll be able to finish all the work now that we're missing half our original team.
