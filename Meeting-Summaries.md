@@ -98,22 +98,31 @@
 * We're unsure we'll be able to finish all the work now that we're missing half our original team.
 
 ## Meeting 19 04/1/21
-* Last week of this part, dear god time is moving fast.
+* 
 
-## Meeting SPECIAL 04/03/21
-* Last week of this part, dear god time is moving fast.
+## Meeting SPECIAL 04/02/21
+* We met with the Professor and talked about what we hoped to accomplished.
+* We are to write and email stating our goals and then go from there.
 
 ## Meeting 20 04/05/21
-* Last week of this part, dear god time is moving fast.
+* We wrote the email, mainly just cutting some excess features and reigning in the scope of the project.
+* Traae has got test code to write.
+* Braydon has UI stuff to implement. Difficulties with the interaction between the actual data nd its display in the UI.
 
 ## Meeting 21 04/08/21
-* Last week of this part, dear god time is moving fast.
+* Traae's file code has some problem. He's addressing that.
+* Braydon's still trucking.
 
 ## Meeting 22 04/13/21
-* Last week of this part, dear god time is moving fast.
+* Traae  had a strange intelliJ error, and just did the first thing he found on forums. His project is now on fire.
+* Braydon's still working the ui.
 
 ## Meeting 23 04/15/21
-* Last week of this part, dear god time is moving fast.
+* We spent another massive chunk of time fixing Traae's mistake, and then fixing out github and ensuring we can still work with each other's data.
+* Traae's gonna get the files fixed.
 
 ## Meeting 24 04/20/21
-* Today's meeting, to be filled out
+* We had a quick meeting today.
+* Traae's going to keep making tests and debugging.
+* Braydon's just working on implementation.
+* At this point we're sure that we're not going to meet the goal we wanted.
