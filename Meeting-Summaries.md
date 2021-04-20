@@ -96,3 +96,24 @@
 * Traae almost has the design problems figured out, today is a big dev day.
 * Braydon's still hammering out the UI.
 * We're unsure we'll be able to finish all the work now that we're missing half our original team.
+
+## Meeting 19 04/1/21
+* Last week of this part, dear god time is moving fast.
+
+## Meeting SPECIAL 04/03/21
+* Last week of this part, dear god time is moving fast.
+
+## Meeting 20 04/05/21
+* Last week of this part, dear god time is moving fast.
+
+## Meeting 21 04/08/21
+* Last week of this part, dear god time is moving fast.
+
+## Meeting 22 04/13/21
+* Last week of this part, dear god time is moving fast.
+
+## Meeting 23 04/15/21
+* Last week of this part, dear god time is moving fast.
+
+## Meeting 24 04/20/21
+* Today's meeting, to be filled out
