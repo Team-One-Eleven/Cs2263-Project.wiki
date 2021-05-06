@@ -126,3 +126,23 @@
 * Traae's going to keep making tests and debugging.
 * Braydon's just working on implementation.
 * At this point we're sure that we're not going to meet the goal we wanted.
+
+## Meeting 25 04/22/21
+* Braydon's still working on implementation.
+* Traae's still working on the tests.
+* Other classes are starting to bog down as we get towards the end of the semester.
+
+
+## Meeting 26 04/27/21
+* We worked together to debug some stuff 
+
+## Meeting 27 04/29/21
+* Braydon had some family stuff to attend to, we didn't have a meeting.
+* Traae got the Test code done, albeit sloppily.
+
+## Meeting 28 05/04/21
+* We had a brief meeting, both working on finals.
+* Thursday will be a big dev day.
+
+## Meeting 29 05/06/21
+* Today, don't forget to write this up traae.
