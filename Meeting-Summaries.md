@@ -145,4 +145,4 @@
 * Thursday will be a big dev day.
 
 ## Meeting 29 05/06/21
-* Today, don't forget to write this up traae.
+* All day CRUNCH baBYYYYYYYYYYYYYYYYYYYYY
